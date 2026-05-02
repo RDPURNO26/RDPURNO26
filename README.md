@@ -1,6 +1,6 @@
 <div align="center">
 
-![Typing SVG](https://readme-typing-svg.demolab.com?font=Syne&weight=700&size=28&pause=1000&color=00D4FF&center=true&vCenter=true&width=700&lines=Hi%2C+I'm+Rahimanid+Dian+Purno;Known+as+RD+Purno;Building+at+the+intersection+of+AI+%26+HCI;From+Bangladesh+%F0%9F%87%A7%F0%9F%87%A9+%E2%86%92+Japan+%F0%9F%87%AF%F0%9F%87%B5)
+![Typing SVG](https://readme-typing-svg.demolab.com?font=Syne&weight=700&size=28&pause=1000&color=00D4FF&center=true&vCenter=true&width=700&lines=Hi%2C+I'm+Rahimanid+Dian+Purno;Known+as+RD+Purno;Building+at+the+intersection+of+AI+%26+HCI)
 
 > *"The plan might not work. I'm building it anyway."*
 
